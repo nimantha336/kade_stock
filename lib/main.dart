@@ -27,7 +27,7 @@ class StockPage extends StatefulWidget {
 }
 
 class _StockPageState extends State<StockPage> {
-  List> _items = [];
+  var _items = [];
 
   @override
   void initState() {
