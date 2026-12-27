@@ -30,8 +30,7 @@ class DBHelper {
     final db = await database;
     return db.insert('items', {'name': name, 'price': price, 'qty': qty});
   }
-
-  static Future<List>> getItems() async {
+static Future getItems() async {
     final db = await database;
     return db.query('items', orderBy: 'id DESC');
   }
