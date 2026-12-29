@@ -6,7 +6,7 @@ plugins {
 
 android {
     namespace = "com.example.kade_stock"
-    compileSdk = 35
+    compileSdk = 36
     ndkVersion = flutter.ndkVersion
 
  compileOptions {
